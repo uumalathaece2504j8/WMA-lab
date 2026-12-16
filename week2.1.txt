@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>25261A04J8</title>
+</head>
+<body>
+
+<h1>Welcome to my website</h1>
+<p>This is my first html homepage.</p>
+
+<h2>My skills</h2>
+<ul>
+<li>C</li>
+<li>Data structures</li>
+<li>python</li>
+<li>html</li>
+</ul>
+
+<h2>MY Daily Routine</h2>
+<ol>
+<li>Wake up</li>
+<li>Playing</li>
+<li>cricket</li>
+</ol>
+
+<h2>favourite website</h2>
+<a href="https://mgit.ac.in"/>Visit Wikipedia</a>
+
+<h2>Image</h2>
+<img src="IMAGE.jpg" alt="IMAGE" width = "400" height = "200">
+
+</body>
+</html>
